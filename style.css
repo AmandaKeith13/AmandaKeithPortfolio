@@ -1,0 +1,179 @@
+
+
+header{
+    margin: 0px;
+
+    background-color: rgb(76, 16, 132);
+    width: 100%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    h1{
+        
+        text-align: center;
+        
+        color: rgb(255, 255, 255);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+}
+h2
+{
+    background-color: rgb(232, 191, 254);
+    padding: 10px;
+    color: rgb(76, 16, 132);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+body{
+    place-items: center;
+    justify-content: center;
+    background-color: rgb(135, 66, 153);
+    margin: 0%;
+    padding: 0%;
+    width: 100%;
+    
+    .navbar ul{
+        list-style-type: none;
+        background-color: rgb(232, 191, 254);
+        padding: 5px;
+        padding-inline: 200px;
+        overflow: hidden;
+  
+        
+    }
+    .navbar a{
+        
+       color: rgb(76, 16, 132);
+       text-decoration: none;
+       padding: 15px;
+       display: block;
+       text-align: center;
+    }
+    .navbar li{
+        float: left;
+    }
+    p{
+        color: white;
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+.box{
+   
+    border-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    width: 600px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+.pro-box{
+     border-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    width: 600px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: rgb(239, 179, 228);
+    padding: 10px;
+    display: flex;
+    margin-bottom: 70px;
+}
+#box1{
+    display: flex;
+    padding: 10px;
+    padding-top: 0px;
+    background-color: rgb(170, 143, 213);
+    margin-bottom: 30px;
+
+}
+h3{
+    padding: 0px;
+    color: rgb(76, 16, 132);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h4{
+    
+    color: rgb(76, 16, 132);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+span{
+    display: inline-block;
+    background-color: rgb(232, 191, 254);
+    padding: 5px;
+    border-color: azure;
+    border-style: solid;
+    border-width: 2px;
+    
+  
+}
+#aboutImg{
+    float: left;
+    width: 260px;
+    height: auto;
+   
+}
+#project-txt1{
+    margin-right: 10px;
+    
+}
+#project-txt2{
+margin-left: 10px;
+}
+
+#box2{
+
+}
+footer{
+    background-color: rgb(76, 16, 132);
+    margin-bottom: 0;
+}
+.full-box{
+    border-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    width: 650px;
+    height: 1500px;
+
+    background-color: rgb(239, 179, 228);
+    padding: 10px;
+    margin-bottom: 70px;
+}
+.full-box2{
+    border-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    width: 650px;
+    height: 1000px;
+
+    background-color: rgb(239, 179, 228);
+    padding: 10px;
+    margin-bottom: 70px;
+}
+.full-box3{
+    border-color: azure;
+    border-style: solid;
+    border-width: 5px;
+    width: 650px;
+    height: 1200px;
+
+    background-color: rgb(239, 179, 228);
+    padding: 10px;
+    margin-bottom: 70px;
+}
+#NestingImg{
+    width: 600px;
+    height: auto;
+}
+#AYSImg{
+    width: 400px;
+    height: auto;
+}
+#NestingOther{
+    width: 300px;
+    height: auto;
+}
